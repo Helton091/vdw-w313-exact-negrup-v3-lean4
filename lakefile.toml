@@ -1,0 +1,83 @@
+name = "vdw_w313_exact_negrup_v3"
+defaultTargets = ["Challenge", "NegRupEngineV3", "W313States", "W313Shard00", "W313Shard01", "W313Shard02", "W313Shard03", "W313Shard04", "W313Shard05", "W313Shard06", "W313Shard07", "W313Shard08", "W313Shard09", "W313Shard10", "W313Shard11", "W313Shard12", "W313Shard13", "W313Shard14", "W313Shard15", "W313Upper", "W313Lower", "W313Exact", "Solution", "VerifyAxioms"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "NegRupEngineV3"
+
+[[lean_lib]]
+name = "W313States"
+
+[[lean_lib]]
+name = "W313Shard00"
+
+[[lean_lib]]
+name = "W313Shard01"
+
+[[lean_lib]]
+name = "W313Shard02"
+
+[[lean_lib]]
+name = "W313Shard03"
+
+[[lean_lib]]
+name = "W313Shard04"
+
+[[lean_lib]]
+name = "W313Shard05"
+
+[[lean_lib]]
+name = "W313Shard06"
+
+[[lean_lib]]
+name = "W313Shard07"
+
+[[lean_lib]]
+name = "W313Shard08"
+
+[[lean_lib]]
+name = "W313Shard09"
+
+[[lean_lib]]
+name = "W313Shard10"
+
+[[lean_lib]]
+name = "W313Shard11"
+
+[[lean_lib]]
+name = "W313Shard12"
+
+[[lean_lib]]
+name = "W313Shard13"
+
+[[lean_lib]]
+name = "W313Shard14"
+
+[[lean_lib]]
+name = "W313Shard15"
+
+[[lean_lib]]
+name = "W313Upper"
+
+[[lean_lib]]
+name = "W313Lower"
+
+[[lean_lib]]
+name = "W313Exact"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "VerifyAxioms"

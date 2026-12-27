@@ -1,0 +1,14 @@
+.lake/
+_build/
+*.olean
+*.olean.private
+*.olean.server
+*.ilean
+*.ir
+*.ir.sig
+*.trace
+__pycache__/
+*.pyc
+.palomar-state*.json
+palomar-state-private.json
+PALOMAR_READY.md
