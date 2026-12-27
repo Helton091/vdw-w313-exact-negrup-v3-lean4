@@ -147,7 +147,7 @@ review:
 alignment:
   namespace: "Green14"
   statements:
-    - source: "W(3, 13) = 160 (FormalConjectures/GreensOpenProblems/14.lean:204)"
+    - source: "W(3, 13) = 160 (FormalConjectures/GreensOpenProblems/14.lean:216)"
       lean: "Green14.W_3_13"
       module: "Challenge"
       status: "proved"

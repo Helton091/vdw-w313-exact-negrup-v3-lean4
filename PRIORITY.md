@@ -18,6 +18,6 @@
 
 ## 2. 截至 `2026-12-27` 的公开 Lean 4 形式化检索记录 / Global audit (`2026-12-27`)
 
-1. **`google-deepmind/formal-conjectures`**：截至 `2026-12-27`（`main` 提交 `fd1551cc69`，并检索至 PR `#12511`），[`FormalConjectures/GreensOpenProblems/14.lean`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/14.lean) 第 204 行 `theorem W_3_13 : W 3 13 = 160 := by sorry` 仍无任何 `formal_proof` 链接，亦无任何已合并或开放 PR 认领 `W_3_13`。
+1. **`google-deepmind/formal-conjectures`**：截至 `2026-12-27`（`main` 提交 `fd1551cc69`，并检索至 PR `#12511`），[`FormalConjectures/GreensOpenProblems/14.lean`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/14.lean) 第 216 行 `theorem W_3_13 : W 3 13 = 160 := by sorry` 仍无任何 `formal_proof` 链接，亦无任何已合并或开放 PR 认领 `W_3_13`。
 2. **Palomar Registry (`data.palomar-registry.org`)**：截至 `2026-12-27`（全库 `4,677` 条公开结果 / `3,496` 个项目），未见任何针对 `Green14.W_3_13` 或 `W(3, 13) = 160` 的已注册条目（既往已注册的最高精确混合值为 `W(3, 9) = 77`）。
 3. **GitHub 与公开网络检索**：以 `"W_3_13"`、`"W 3 13 = 160"`、`"Green14.W 3 13"`、`"W(3,13) = 160" lean4` 等关键词检索公开仓库与文献，截至 `2026-12-27` 未发现任何更早公开的 `W(3, 13) = 160` Lean 4 形式化证明。若未来出现更早时间戳的独立公开形式化，本文件将如实补充记录。

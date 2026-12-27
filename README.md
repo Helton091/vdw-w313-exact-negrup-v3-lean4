@@ -4,7 +4,7 @@
 
 $$\texttt{Green14.W\_3\_13} : \texttt{Green14.W 3 13 = 160}$$
 
-与 `google-deepmind/formal-conjectures`（[`FormalConjectures/GreensOpenProblems/14.lean`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/14.lean) 第 204 行）定义与陈述逐字节一致。
+与 `google-deepmind/formal-conjectures`（[`FormalConjectures/GreensOpenProblems/14.lean`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/GreensOpenProblems/14.lean) 第 216 行）定义与陈述逐字节一致。
 
 - **纯 `Init` 核心定理 [`NegRupV3.X13`](W313Exact.lean)（`NegRupV3.Exact 160 13`）**：零 Mathlib 依赖，**唯一公理仅为 `[propext]`**；涵盖全部 `7,629,208` 条 24-bit 紧凑指令（`1,863` 块、`1,648,371` 个叶冲突）与 `159` 点显式下界见证（`29` 个红点位掩码 `R13`）。
 - **16 路零依赖并行分片架构**：[`W313Shard00.lean`](W313Shard00.lean)–[`W313Shard15.lean`](W313Shard15.lean)（每片 `116–117` 块、`≤ 8,212` 行、`3.13–3.25 MB`），各片仅导入 `NegRupEngineV3` 与 17 个边界状态 [`W313States.lean`](W313States.lean)，实现**无串行依赖链的 100% 并行内核编译**；每片公开 `.olean` 接口仅 `4,024` 字节，[`W313Upper.lean`](W313Upper.lean) 汇编耗时不足 `1` 秒。
@@ -20,7 +20,7 @@ This repository gives an unconditional, pure-kernel **Lean 4.36.0** proof of the
 
 | 项目 / Metric | 数值 / Value |
 | --- | --- |
-| **目标陈述 / Target** | `Green14.W_3_13 : Green14.W 3 13 = 160` (`FormalConjectures/GreensOpenProblems/14.lean:204`) |
+| **目标陈述 / Target** | `Green14.W_3_13 : Green14.W 3 13 = 160` (`FormalConjectures/GreensOpenProblems/14.lean:216`) |
 | **纯 `Init` 核心定理** | `NegRupV3.X13 : NegRupV3.Exact 160 13`（唯一公理 `[propext]`） |
 | **V3 紧凑指令总数** | **`7,629,208`** 条 24-bit 指令（每 32 条打包为 1 个 `Nat`，分 `1,863` 个 4,096 指令块） |
 | **指令构成 / Census** | 强迫红点与即时 3-AP 闭包 `4,334,215` · 蓝 13-AP 冲突 `1,648,299` · 红蓝碰撞 `72` · 普通二分 `1,644,874` · 构造性回文镜像三分 `1,748` |
