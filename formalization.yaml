@@ -38,13 +38,17 @@ sources:
     note: >-
       First presented in this repository. Mathematical priority for the classical value
       W(3, 13) = 160 belongs to Landman, Robertson, and Culver (Integers 5, 2005, #A10;
-      surveyed in Ahmed, Kullmann, and Snevily, DAM 174, 2014). This repository contributes
-      the third-generation zero-Mathlib constructive eager-mask kernel engine NegRupEngineV3
-      (24-bit instructions packed 32 per arbitrary-precision Nat, constructive symmetry
-      invariant, [propext]-only core theorem NegRupV3.X13), a 16-way parallel shard layout,
-      and a complete end-to-end Lean 4.36.0 formalization of Green14.W_3_13 : Green14.W 3 13 = 160.
-      No prior public Lean 4 formalization of W(3, 13) = 160 was found in our 2026-12-27 audit
-      of FormalConjectures, the Palomar Registry, and public GitHub repositories.
+      surveyed in Ahmed, Kullmann, and Snevily, DAM 174, 2014). Independent earlier public
+      Lean 4 formalizations of W(3, 10) = 97 through W(3, 14) = 186 (including W(3, 13) = 160)
+      were posted on lefttosolve.com (GuillaumeBAUD-coder/open-math-agents /
+      lefttosolve2/open-math-agents, Nov 27-29, 2026; not registered on Palomar and not linked
+      in google-deepmind/formal-conjectures as of 2027-01-01), using elevated
+      set_option maxHeartbeats overrides (up to 379x on W(3, 13)). This repository contributes
+      an independent default-heartbeat, zero-set_option, decide +kernel, pure-Init
+      [propext]-only NegRupV3 16-way dependency-free parallel-sharded kernel formalization
+      (7,629,208 packed 24-bit instructions across 1,863 blocks; constructive symmetry
+      invariant; NegRupV3.X13 depending solely on [propext]) packaged for the Palomar Registry
+      and FormalConjectures (Green14.W_3_13 : Green14.W 3 13 = 160).
   - title: "Some new van der Waerden numbers and some van der Waerden-type numbers"
     authors:
       - "Bruce M. Landman"
@@ -82,7 +86,18 @@ related_formalizations:
     note: >-
       Definitions Set.IsAPOfLengthWith, Set.IsAPOfLength, Green14.mixedMonoAPGuaranteeSet,
       Green14.W, and target theorem Green14.W_3_13 : Green14.W 3 13 = 160 match this
-      Apache-2.0 file verbatim (unclaimed with 0 formal_proof links on main as of 2026-12-27).
+      Apache-2.0 file verbatim (line 216; not linked to any formal_proof on main as of
+      2027-01-01).
+  - id: "https://github.com/GuillaumeBAUD-coder/open-math-agents"
+    relationship: "other"
+    note: >-
+      Independent earlier public Lean 4 formalizations of W(3, 10) = 97 through W(3, 14) = 186
+      (including W(3, 13) = 160) posted on lefttosolve.com (GuillaumeBAUD-coder/open-math-agents
+      / lefttosolve2/open-math-agents, Nov 27-29, 2026; not registered on Palomar and not linked
+      in google-deepmind/formal-conjectures as of 2027-01-01). Those earlier files rely on
+      elevated set_option maxHeartbeats overrides (up to 379x on W(3, 13)); this repository
+      provides an independent default-heartbeat, zero-set_option, decide +kernel, pure-Init
+      [propext]-only NegRupV3 16-way parallel-sharded kernel formalization.
   - id: "https://github.com/Helton091/vdw-w3k-exact-negrup-lean4"
     relationship: "other"
     note: >-
